@@ -1,5 +1,7 @@
 # HANTOL STR1
 
+Developed by **HongSun Sim (심홍선)**
+
 HANTOL (한톨) is a lossless compressor tuned for the [Large Text Compression Benchmark](https://mattmahoney.net/dc/text.html). This Windows x64 release runs offline. It accepts the exact enwik8 and enwik9 files, plus their first 1,000,000 bytes for a quick test.
 
 **[Download the encoder](https://github.com/sim-red-line/HANTOL/releases/download/STR1/HANTOL-STR1-encoder-win64.zip)** · **[Download the decoder](https://github.com/sim-red-line/HANTOL/releases/download/STR1/HANTOL-STR1-decoder-exe.zip)** · [Official test data](https://mattmahoney.net/dc/textdata.html)
