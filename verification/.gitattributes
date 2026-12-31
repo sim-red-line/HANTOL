@@ -1,0 +1,2 @@
+# The verifier checks exact bytes, including the original line endings.
+* -text

@@ -8,6 +8,12 @@ HANTOL (한톨) is a lossless compressor tuned for the [Large Text Compression B
 
 The binaries are free to download and test. Use a Windows x64 machine with x86-64-v3 support, including AVX2. No account, external dictionary, model download or network connection is required to run them.
 
+## Research verification
+
+**[Information Gain and the Cost of Acceptance Under Local Differential Privacy](verification/README.md)**
+
+Reproduce the mathematical checks, two finite counterexamples, and the figure, or replay the recorded STR1 coding experiment. The [verification package](verification/) runs offline with Python 3.11 or later. It is independent of the benchmark commands below.
+
 ## Measured sizes
 
 | Item | Bytes |
